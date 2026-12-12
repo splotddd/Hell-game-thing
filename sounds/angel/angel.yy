@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"angel",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":0,
+  "conversionMode":0,
+  "duration":0.11002268,
+  "exportDir":"",
+  "name":"angel",
+  "parent":{
+    "name":"Angel",
+    "path":"folders/Sounds/Dialouge/Angel.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":11025,
+  "soundFile":"angel.mp3",
+  "volume":1.0,
+}

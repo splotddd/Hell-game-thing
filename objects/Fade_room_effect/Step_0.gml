@@ -65,3 +65,13 @@ if(fade_state == -1){	/// @DnDAction : YoYo Games.Common.Variable
 		/// @DnDArgument : "var_1" "fade_state"
 		fade_alpha = 0;
 		fade_state = 0;}}
+
+// Keep the field song running across the three Covatousness Fields rooms.
+var _in_fields = (room == Room1 || room == Purg_entrance || room == Secret_Item1);
+if (_in_fields) {
+	if (!audio_is_playing(Fields_Music)) {
+		audio_play_sound(Fields_Music, 0, true, 1.0);
+	}
+} else if (audio_is_playing(Fields_Music)) {
+	audio_stop_sound(Fields_Music);
+}

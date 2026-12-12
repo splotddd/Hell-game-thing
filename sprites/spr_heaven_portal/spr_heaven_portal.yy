@@ -12,18 +12,18 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"4d1f0b6a-acd3-42ca-88a7-0b9773fa9dc0","name":"4d1f0b6a-acd3-42ca-88a7-0b9773fa9dc0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"cef52655-cab7-48bb-8f97-61ce75732d2f","name":"cef52655-cab7-48bb-8f97-61ce75732d2f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"1eff287c-6960-4f28-acf8-21f6ffc2046b","name":"1eff287c-6960-4f28-acf8-21f6ffc2046b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"96dc4218-b200-4bfa-80bb-0208965d996d","name":"96dc4218-b200-4bfa-80bb-0208965d996d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"bf1cef4f-82a1-46c9-ae65-55d78f93d028","name":"bf1cef4f-82a1-46c9-ae65-55d78f93d028","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c60e59e2-8df8-4f46-9267-83673779d61b","name":"c60e59e2-8df8-4f46-9267-83673779d61b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"2139afe5-7daa-45a5-b99e-1246f4b6f7bc","name":"2139afe5-7daa-45a5-b99e-1246f4b6f7bc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6c81d25c-5795-435b-9584-9286e432081c","name":"6c81d25c-5795-435b-9584-9286e432081c","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"4f58549f-a298-406b-b50d-5e26c035f154","name":"4f58549f-a298-406b-b50d-5e26c035f154","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"69478fc0-aff2-4078-82ea-1f7a2e26adc8","name":"69478fc0-aff2-4078-82ea-1f7a2e26adc8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":48,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"5b317e17-d93d-4a80-b92b-65a9e571d0b7","blendMode":0,"displayName":"default","isLocked":false,"name":"5b317e17-d93d-4a80-b92b-65a9e571d0b7","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"f30b0354-b1d2-4fc4-88fe-06204b164331","blendMode":0,"displayName":"default","isLocked":false,"name":"f30b0354-b1d2-4fc4-88fe-06204b164331","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_heaven_portal",
   "nineSlice":null,
@@ -73,20 +73,20 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4d1f0b6a-acd3-42ca-88a7-0b9773fa9dc0","path":"sprites/spr_heaven_portal/spr_heaven_portal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"b2b09e18-82dd-4b90-bf7d-ff340681a1ba","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c60e59e2-8df8-4f46-9267-83673779d61b","path":"sprites/spr_heaven_portal/spr_heaven_portal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"fff818c7-16dd-4339-8c5a-d5abfe232877","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cef52655-cab7-48bb-8f97-61ce75732d2f","path":"sprites/spr_heaven_portal/spr_heaven_portal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"5e5e38a0-5351-4a1a-8df4-67fab6d092f3","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2139afe5-7daa-45a5-b99e-1246f4b6f7bc","path":"sprites/spr_heaven_portal/spr_heaven_portal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"57dff625-4ca1-479d-b1b1-8cd59348a383","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1eff287c-6960-4f28-acf8-21f6ffc2046b","path":"sprites/spr_heaven_portal/spr_heaven_portal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"ad644f20-2d5e-499e-b920-05a0329a5c58","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6c81d25c-5795-435b-9584-9286e432081c","path":"sprites/spr_heaven_portal/spr_heaven_portal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6f9f3b4e-b0c3-4361-b1de-f3c5fc32569c","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"96dc4218-b200-4bfa-80bb-0208965d996d","path":"sprites/spr_heaven_portal/spr_heaven_portal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"ab233ee1-9afc-435f-8a34-378e5a75ceb8","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4f58549f-a298-406b-b50d-5e26c035f154","path":"sprites/spr_heaven_portal/spr_heaven_portal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d44600c9-22ea-4e87-9bd3-61d238968c41","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"bf1cef4f-82a1-46c9-ae65-55d78f93d028","path":"sprites/spr_heaven_portal/spr_heaven_portal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"cbc6d2d8-83e9-4347-a3fd-ebb9b86a0d8a","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"69478fc0-aff2-4078-82ea-1f7a2e26adc8","path":"sprites/spr_heaven_portal/spr_heaven_portal.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d2c8a1c6-9289-4ae1-8481-fbf633dd2894","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

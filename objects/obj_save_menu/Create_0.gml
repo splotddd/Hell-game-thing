@@ -27,8 +27,8 @@ var l0608F317_0 = file_exists("save1.ini");if(l0608F317_0){	/// @DnDAction : 
 	/// @DnDArgument : "type" "1"
 	/// @DnDArgument : "section" ""Player""
 	/// @DnDArgument : "key" ""LV""
-	/// @DnDArgument : "default" ""1""
-	loaded_lv = ini_read_real("Player", "LV", "1");
+	/// @DnDArgument : "default" "1"
+	loaded_lv = ini_read_real("Player", "LV", 1);
 
 	/// @DnDAction : YoYo Games.Files.Ini_Read
 	/// @DnDVersion : 1
@@ -38,8 +38,8 @@ var l0608F317_0 = file_exists("save1.ini");if(l0608F317_0){	/// @DnDAction : 
 	/// @DnDArgument : "type" "1"
 	/// @DnDArgument : "section" ""Player""
 	/// @DnDArgument : "key" ""Room""
-	/// @DnDArgument : "default" ""Room1""
-	loaded_room = ini_read_real("Player", "Room", "Room1");
+	/// @DnDArgument : "default" "Room1"
+	loaded_room = ini_read_real("Player", "Room", Room1);
 
 	/// @DnDAction : YoYo Games.Files.Close_Ini
 	/// @DnDVersion : 1

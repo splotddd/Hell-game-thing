@@ -1,4 +1,6 @@
-/// @DnDAction : YoYo Games.Rooms.Next_Room
+/// @DnDAction : YoYo Games.Rooms.Go_To_Room
 /// @DnDVersion : 1
 /// @DnDHash : 399812BE
-room_goto_next();
+/// @DnDArgument : "room" "Main_Menu"
+/// @DnDSaveInfo : "room" "Main_Menu"
+room_goto(Main_Menu);

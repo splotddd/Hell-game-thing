@@ -1,3 +1,22 @@
+/// @DnDAction : YoYo Games.Instances.If_Instance_Exists
+/// @DnDVersion : 1
+/// @DnDHash : 6546FD81
+/// @DnDArgument : "obj" "obj_textbox"
+/// @DnDSaveInfo : "obj" "obj_textbox"
+var l6546FD81_0 = false;l6546FD81_0 = instance_exists(obj_textbox);if(l6546FD81_0){	/// @DnDAction : YoYo Games.Common.Variable
+	/// @DnDVersion : 1
+	/// @DnDHash : 387F3E2E
+	/// @DnDParent : 6546FD81
+	/// @DnDArgument : "expr" "false"
+	/// @DnDArgument : "var" "is_walking"
+	is_walking = false;
+
+	/// @DnDAction : YoYo Games.Common.Exit_Event
+	/// @DnDVersion : 1
+	/// @DnDHash : 1E52B4A6
+	/// @DnDParent : 6546FD81
+	exit;}
+
 /// @DnDAction : YoYo Games.Common.Variable
 /// @DnDVersion : 1
 /// @DnDHash : 5D3CF1D8
@@ -249,8 +268,8 @@ if(move_x != 0 && move_y != 0){	/// @DnDAction : YoYo Games.Common.Variable
 /// @DnDArgument : "yvel" "move_y"
 /// @DnDArgument : "maxxmove" "2"
 /// @DnDArgument : "maxymove" "2"
-/// @DnDArgument : "object" "wall_tilemap"
-move_and_collide(move_x, move_y, [wall_tilemap],4,0,0,2,2);
+/// @DnDArgument : "object" "wall_tilemap, obj_solid"
+move_and_collide(move_x, move_y, [wall_tilemap, obj_solid],4,0,0,2,2);
 
 /// @DnDAction : YoYo Games.Movement.move_and_collide
 /// @DnDVersion : 1
@@ -308,17 +327,17 @@ if(tile_id == 2){	/// @DnDAction : YoYo Games.Common.Set_Global
 	/// @DnDVersion : 1
 	/// @DnDHash : 22262691
 	/// @DnDParent : 38730C18
-	/// @DnDArgument : "value" "70"
+	/// @DnDArgument : "value" "295"
 	/// @DnDArgument : "var" "target_x"
-	global.target_x = 70;
+	global.target_x = 295;
 
 	/// @DnDAction : YoYo Games.Common.Set_Global
 	/// @DnDVersion : 1
 	/// @DnDHash : 4C8FDFC7
 	/// @DnDParent : 38730C18
-	/// @DnDArgument : "value" "180"
+	/// @DnDArgument : "value" "155"
 	/// @DnDArgument : "var" "target_y"
-	global.target_y = 180;
+	global.target_y = 155;
 
 	/// @DnDAction : YoYo Games.Common.Execute_Code
 	/// @DnDVersion : 1
@@ -360,6 +379,84 @@ if(tile_id == 3){	/// @DnDAction : YoYo Games.Common.Set_Global
 	    Fade_room_effect.target_room = Secret_Item1;
 	    Fade_room_effect.fade_state = 1;
 	}}
+
+/// @DnDAction : YoYo Games.Mouse & Keyboard.If_Key_Pressed
+/// @DnDVersion : 1
+/// @DnDHash : 7CCD7DB3
+/// @DnDArgument : "key" "vk_enter"
+var l7CCD7DB3_0;l7CCD7DB3_0 = keyboard_check_pressed(vk_enter);if (l7CCD7DB3_0){	/// @DnDAction : YoYo Games.Collisions.If_Collision_Shape
+	/// @DnDVersion : 1.1
+	/// @DnDHash : 22A62BC5
+	/// @DnDParent : 7CCD7DB3
+	/// @DnDArgument : "x1" "-48"
+	/// @DnDArgument : "x1_relative" "1"
+	/// @DnDArgument : "y1" "-48"
+	/// @DnDArgument : "y1_relative" "1"
+	/// @DnDArgument : "x2" "48"
+	/// @DnDArgument : "x2_relative" "1"
+	/// @DnDArgument : "y2" "48"
+	/// @DnDArgument : "y2_relative" "1"
+	/// @DnDArgument : "target" "near_npc"
+	/// @DnDArgument : "target_temp" "1"
+	/// @DnDArgument : "obj" "obj_interactable"
+	/// @DnDArgument : "shape" "2"
+	/// @DnDSaveInfo : "obj" "obj_interactable"
+	var l22A62BC5_0 = collision_ellipse(x + -48, y + -48, x + 48, y + 48, [obj_interactable], true, 1);
+	var near_npc = l22A62BC5_0;if((l22A62BC5_0)){	/// @DnDAction : YoYo Games.Instances.Create_Instance
+		/// @DnDVersion : 1
+		/// @DnDHash : 0A19AFD8
+		/// @DnDParent : 22A62BC5
+		/// @DnDArgument : "var" "new_box"
+		/// @DnDArgument : "objectid" "obj_textbox"
+		/// @DnDArgument : "layer" ""Dialog""
+		/// @DnDSaveInfo : "objectid" "obj_textbox"
+		new_box = instance_create_layer(0, 0, "Dialog", obj_textbox);
+	
+		/// @DnDAction : YoYo Games.Common.Variable
+		/// @DnDVersion : 1
+		/// @DnDHash : 2292288A
+		/// @DnDInput : 8
+		/// @DnDApplyTo : {obj_textbox}
+		/// @DnDParent : 22A62BC5
+		/// @DnDArgument : "expr" "near_npc.text_1"
+		/// @DnDArgument : "expr_1" "near_npc.text_2"
+		/// @DnDArgument : "expr_2" "near_npc.text_3"
+		/// @DnDArgument : "expr_3" "near_npc.total_pages"
+		/// @DnDArgument : "expr_4" "near_npc.portrait"
+		/// @DnDArgument : "expr_5" "near_npc.npc_name"
+		/// @DnDArgument : "expr_6" "near_npc.voice_sound"
+		/// @DnDArgument : "expr_7" "near_npc.voice_pitch"
+		/// @DnDArgument : "var" "page_1"
+		/// @DnDArgument : "var_1" "page_2"
+		/// @DnDArgument : "var_2" "page_3"
+		/// @DnDArgument : "var_3" "max_pages"
+		/// @DnDArgument : "var_4" "portrait"
+		/// @DnDArgument : "var_5" "npc_name"
+		/// @DnDArgument : "var_6" "voice_sound"
+		/// @DnDArgument : "var_7" "voice_pitch"
+		with(obj_textbox) {
+		page_1 = near_npc.text_1;
+		page_2 = near_npc.text_2;
+		page_3 = near_npc.text_3;
+		max_pages = near_npc.total_pages;
+		portrait = near_npc.portrait;
+		npc_name = near_npc.npc_name;
+		voice_sound = near_npc.voice_sound;
+		voice_pitch = near_npc.voice_pitch;
+		/// @DnDAction : YoYo Games.Common.Execute_Code
+		/// @DnDVersion : 1
+		/// @DnDHash : 3E7A2C91
+		/// @DnDArgument : "code" "if (variable_instance_exists(near_npc, "dialogue_words")) {$(13_10)    dialogue_question = near_npc.dialogue_question;$(13_10)    dialogue_words = near_npc.dialogue_words;$(13_10)    dialogue_replies = near_npc.dialogue_replies;$(13_10)    dialogue_events = near_npc.dialogue_events;$(13_10)    dialogue_mode = (array_length(dialogue_words) > 0) ? "INTRO" : "TEXT";$(13_10)    dialogue_source = near_npc;$(13_10)}$(13_10)"
+		if (variable_instance_exists(near_npc, "dialogue_words")) {
+			dialogue_question = near_npc.dialogue_question;
+			dialogue_words = near_npc.dialogue_words;
+			dialogue_replies = near_npc.dialogue_replies;
+			dialogue_events = near_npc.dialogue_events;
+			dialogue_mode = (array_length(dialogue_words) > 0) ? "INTRO" : "TEXT";
+			dialogue_source = near_npc;
+		}
+		
+		}}}
 
 /// @DnDAction : YoYo Games.Common.If_Variable
 /// @DnDVersion : 1
